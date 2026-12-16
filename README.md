@@ -1,64 +1,30 @@
-<div align="center">
-  <img src="./Header.svg" alt="tlaghzal header" width="100%"/>
-</div>
+# Tarik Laghzal
 
-<h1 align="center">tlaghzal</h1>
+Software engineering student at [1337](https://1337.ma/) (42 Network), Morocco.
 
-<p align="center">
-  Systems Programming Student @ 1337 (42 Network) • C • Linux/POSIX • Low-Level Engineering
-</p>
+I work on systems programming, backend infrastructure, and applied AI. I care about understanding the underlying mechanisms: resource ownership, concurrency, networking, retrieval quality, and reproducible testing.
 
-<p align="center">
-  <a href="https://github.com/Laghzal49"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Laghzal49-161B22?style=for-the-badge&logo=github"></a>
-  <img alt="C" src="https://img.shields.io/badge/C-Systems-00599C?style=for-the-badge&logo=c">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-POSIX-FCC624?style=for-the-badge&logo=linux&logoColor=111111">
-  <img alt="42" src="https://img.shields.io/badge/42-1337.ma-80CBC4?style=for-the-badge&logo=42&logoColor=111111">
-</p>
+## Selected projects
 
-## About
+| Project | What to look at |
+| --- | --- |
+| **[RAG Against the Machine](https://github.com/laghzal49/Rag-Against-the-machine)** | Code-aware retrieval using Tree-sitter, a custom BM25 index, source spans, and local Qwen generation. Includes a retrieval evaluation workflow. |
+| **[Codexion](https://github.com/laghzal49/Codexion-42)** | A C/POSIX concurrency simulator: worker threads, contended resources, FIFO/EDF scheduling with heaps, condition variables, and shutdown coordination. |
+| **[Call Me Maybe](https://github.com/laghzal49/Call-me-maybe)** | Constrained LLM decoding with a token trie and typed arguments for structured function calling. |
+| **[ft_ncdu](https://github.com/laghzal49/ft_ncdu)** | A disk-usage explorer with a C/ncurses TUI, a Python desktop interface, and cross-platform build tooling. |
+| **[A-Maze-ing](https://github.com/laghzal49/A-maze-ing-42)** | Seeded maze generation, bitmask wall representation, BFS pathfinding, and a reusable Python package. |
 
-I build low-level software with focus on memory safety, performance, and clean architecture.
+## Engineering focus
 
-- Build robust C projects from scratch.
-- Work daily in Linux/POSIX environments.
-- Debug and validate with `gdb`, `valgrind`, and disciplined testing.
+- **Languages:** Go, C, Python
+- **Systems:** Linux/POSIX, processes, threads, sockets, memory management
+- **Backend:** TCP, concurrency, resource lifecycle, containers
+- **Applied AI:** retrieval, chunking, tokenization, constrained decoding
+- **Tools:** Git, Make, GDB, Delve, Docker, Neovim
 
-## Featured Projects
-
-### ft_malloc
-Lightweight memory manager in C using an intrusive doubly linked list.
-
-- O(1) insertion/removal of tracked allocations
-- Bulk cleanup via `free_all()`
-- Panic-safe cleanup flow with `ft_panic()`
-
-### A-Maze-ing
-Maze generator in Python with a bitmask wall system.
-
-- Deterministic grid logic
-- Clean generation flow and maintainable structure
-
-### My-Git
-CLI automation toolkit for Git workflows.
-
-- Speeds up repetitive repository commands
-- Improves day-to-day workflow consistency
-
-## Tech Stack
-
-- **Languages**: C, Python, Go (learning)
-- **Systems**: Linux, POSIX, pthread
-- **Tooling**: Make, GDB, Valgrind, Git
-- **Other**: Arduino, Adobe Premiere Pro
+My repositories include coursework, experiments, and collaborative or tool-assisted development. Project documentation distinguishes implemented behavior from plans and reports tests or benchmarks with their scope.
 
 ## Contact
 
-- **GitHub**: https://github.com/Laghzal49
-- **Instagram**: @Gl1tch_49
-- **Email**: tlaghzal@student.1337.ma
-
----
-
-<div align="center">
-  <sub>Write it clean. Debug it hard. Ship it stable.</sub>
-</div>
+- GitHub: [@laghzal49](https://github.com/laghzal49)
+- Student email: [tlaghzal@student.1337.ma](mailto:tlaghzal@student.1337.ma)
