@@ -14,6 +14,11 @@ I work on systems programming, backend infrastructure, and applied AI. I care ab
 | **[ft_ncdu](https://github.com/laghzal49/ft_ncdu)** | A disk-usage explorer with a C/ncurses TUI, a Python desktop interface, and cross-platform build tooling. |
 | **[A-Maze-ing](https://github.com/laghzal49/A-maze-ing-42)** | Seeded maze generation, bitmask wall representation, BFS pathfinding, and a reusable Python package. |
 
+## Collaborative projects
+
+- **[Pac-Man](https://github.com/simo-asl/Pac-Man)** — developed with mel-asla as part of the 42 curriculum. Pygame-based arcade game with procedural mazes, ghost AI and BFS pathfinding, mode-specific game state, timing, and persistent high scores.
+- **[Elite 1337](https://github.com/jawadelyousfi17/elite-1337)** — contributed to a campus community platform through pull requests, including optional card-link regeneration and corrections/ranking fixes.
+
 ## Engineering focus
 
 - **Languages:** Go, C, Python
