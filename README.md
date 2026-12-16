@@ -20,7 +20,6 @@ Software engineering student at [1337](https://1337.ma/) (42 Network), Morocco. 
 ## Collaboration
 
 - [**Pac-Man**](https://github.com/simo-asl/Pac-Man) · Team project with mel-asla. Pygame recreation featuring procedural mazes, multiple ghost behaviors, game modes, pause-aware timing, and persistent high scores.
-- [**Elite 1337**](https://github.com/jawadelyousfi17/elite-1337) · Campus platform contribution: [pull request #5](https://github.com/jawadelyousfi17/elite-1337/pull/5) addresses correction-queue behavior, privacy controls, and API reliability.
 
 ## What I'm working on
 
