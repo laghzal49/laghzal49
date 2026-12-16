@@ -5,7 +5,7 @@
 Software engineering student at [1337](https://1337.ma/) (42 Network), Morocco. I'm interested in the fundamentals behind reliable software: concurrency, networking, Linux, resource management, and performance. I learn by implementing systems, testing failure cases, and documenting the trade-offs.
 
 **Interested in backend, infrastructure and systems engineering internships or junior opportunities.**  
-[Email me](mailto:laghzaltarik0@gmail.com) · [GitHub](https://github.com/laghzal49)
+[Email](mailto:laghzaltarik0@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tarik-laghzal-53a132186/)
 
 ## Selected engineering projects
 
@@ -34,9 +34,9 @@ Software engineering student at [1337](https://1337.ma/) (42 Network), Morocco. 
 **Tools:** Git · Make · Docker · GDB · Delve · Neovim  
 **AI:** BM25 · Tree-sitter · tokenization · constrained decoding
 
-My portfolio includes coursework, experiments, collaborative projects, and tool-assisted work. I value clear provenance, honest evaluation, and code I can explain and defend.
+Each project is described according to its actual implementation and documented evaluation. The portfolio includes coursework, experiments, collaborative projects, and tool-assisted work.
 
 ## Contact
 
-**Personal:** [laghzaltarik0@gmail.com](mailto:laghzaltarik0@gmail.com)  
+**Professional contact:** [laghzaltarik0@gmail.com](mailto:laghzaltarik0@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tarik-laghzal-53a132186/)  
 **Student:** [tlaghzal@student.1337.ma](mailto:tlaghzal@student.1337.ma)
